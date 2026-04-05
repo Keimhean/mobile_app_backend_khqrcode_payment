@@ -1,0 +1,63 @@
+import '../models/models.dart';
+
+const List<Category> mockCategories = [
+  Category(id: 'c1', name: 'Fashion'),
+  Category(id: 'c2', name: 'Accessories'),
+  Category(id: 'c3', name: 'Shoes'),
+  Category(id: 'c4', name: 'Beauty'),
+];
+
+const List<Product> mockProducts = [
+  Product(
+    id: 'p1',
+    name: 'Terracotta Linen Shirt',
+    price: 29.99,
+    imageUrl: 'https://picsum.photos/seed/kh1/600/600',
+    categoryId: 'c1',
+    description: 'Breathable everyday shirt with soft texture.',
+    stock: 18,
+    rating: 4.6,
+    colors: ['Terracotta', 'Ivory', 'Olive'],
+    sizes: ['S', 'M', 'L'],
+    isFeatured: true,
+    isOnSale: true,
+  ),
+  Product(
+    id: 'p2',
+    name: 'Bamboo Carry Tote',
+    price: 18.50,
+    imageUrl: 'https://picsum.photos/seed/kh2/600/600',
+    categoryId: 'c2',
+    description: 'Daily tote bag with reinforced handle.',
+    stock: 34,
+    rating: 4.4,
+    colors: ['Beige', 'Black'],
+    sizes: ['One Size'],
+    isFeatured: true,
+  ),
+  Product(
+    id: 'p3',
+    name: 'Street Runner Sneaker',
+    price: 54.00,
+    imageUrl: 'https://picsum.photos/seed/kh3/600/600',
+    categoryId: 'c3',
+    description: 'Lightweight sneaker designed for comfort.',
+    stock: 12,
+    rating: 4.8,
+    colors: ['White', 'Gray'],
+    sizes: ['40', '41', '42', '43'],
+    isOnSale: true,
+  ),
+  Product(
+    id: 'p4',
+    name: 'Rose Clay Serum',
+    price: 15.25,
+    imageUrl: 'https://picsum.photos/seed/kh4/600/600',
+    categoryId: 'c4',
+    description: 'Hydrating serum with natural extracts.',
+    stock: 25,
+    rating: 4.3,
+    colors: ['N/A'],
+    sizes: ['30ml'],
+  ),
+];

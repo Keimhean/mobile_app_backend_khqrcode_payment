@@ -1,0 +1,26 @@
+services:
+  payment:
+    build:
+      context: ./Payment
+      dockerfile: Dockerfile
+    container_name: payment-service
+    environment:
+      PORT: 5001
+      KHQR_TOKEN: ${KHQR_TOKEN:-}
+    ports:
+      - "5001:5001"
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: backend-service
+    depends_on:
+      - payment
+    env_file:
+      - ./backend/.env
+    environment:
+      PYTHON_PAYMENT_URL: http://payment:5001
+      PORT: 4001
+    ports:
+      - "4001:4001"
